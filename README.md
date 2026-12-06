@@ -12,8 +12,7 @@ I chose Go for reasons directly relevant to what this assignment tests:
   let me control transaction isolation at the driver level, which is where the
   "no double-charges under concurrent requests" requirement lives.
 - **No framework needed** — Go 1.22's `net/http` natively supports method-scoped routing
-  (`POST /accounts`, `GET /accounts/{id}/balance`) with zero dependencies,
-  matching the assignment's "no framework required" spirit.
+  (`POST /accounts`, `GET /accounts/{id}/balance`) with zero dependencies.
 - **finally, I like compiled languages as it offers reliability** 
 
 ---
